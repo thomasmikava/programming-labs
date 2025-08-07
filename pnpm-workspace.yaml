@@ -1,0 +1,4 @@
+packages:
+  - "packages/*"
+  - "exercises/react/*"
+  - "exercises/node/*"
