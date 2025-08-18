@@ -1,0 +1,120 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.2.0/schema.json",
+  "files": {
+    "includes": ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx"],
+    "ignoreUnknown": false
+  },
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "a11y": {
+        "recommended": true
+      },
+      "complexity": {
+        "recommended": true
+      },
+      "correctness": {
+        "recommended": true
+      },
+      "nursery": {
+        "recommended": true
+      },
+      "performance": {
+        "recommended": true
+      },
+      "security": {
+        "recommended": true
+      },
+      "style": {
+        "recommended": true,
+        "useImportType": "error",
+        "useExportType": "error"
+      },
+      "suspicious": {
+        "recommended": true
+      }
+    }
+  },
+  "formatter": {
+    "enabled": true,
+    "formatWithErrors": false,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineEnding": "lf",
+    "lineWidth": 80,
+    "attributePosition": "auto"
+  },
+  "javascript": {
+    "formatter": {
+      "jsxQuoteStyle": "double",
+      "quoteProperties": "asNeeded",
+      "semicolons": "always",
+      "arrowParentheses": "always",
+      "bracketSameLine": false,
+      "bracketSpacing": true,
+      "quoteStyle": "single",
+      "trailingCommas": "es5"
+    },
+    "globals": ["console", "process"]
+  },
+  "json": {
+    "formatter": {
+      "enabled": true
+    }
+  },
+  "css": {
+    "formatter": {
+      "enabled": true
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["exercises/react/**/*.ts", "exercises/react/**/*.tsx"],
+      "javascript": {
+        "globals": [
+          "window",
+          "document",
+          "console",
+          "setTimeout",
+          "setInterval",
+          "clearTimeout",
+          "clearInterval"
+        ]
+      }
+    },
+    {
+      "includes": ["exercises/node/**/*.ts"],
+      "javascript": {
+        "globals": [
+          "process",
+          "console",
+          "Buffer",
+          "__dirname",
+          "__filename",
+          "global",
+          "require"
+        ]
+      }
+    },
+    {
+      "includes": ["scripts/**/*.js"],
+      "javascript": {
+        "globals": [
+          "process",
+          "console",
+          "Buffer",
+          "__dirname",
+          "__filename",
+          "global",
+          "require"
+        ]
+      }
+    }
+  ]
+}

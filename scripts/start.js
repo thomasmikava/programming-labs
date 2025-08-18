@@ -1,8 +1,8 @@
-import inquirer from 'inquirer';
 import { exec } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import inquirer from 'inquirer';
 
 // Recreate __dirname for ES Modules
 const __filename = fileURLToPath(import.meta.url);
