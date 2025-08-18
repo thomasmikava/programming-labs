@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "start": "node ./scripts/start.js",
+    "create-exercise": "node ./scripts/create-exercise.js",
     "lint": "biome lint .",
     "lint:fix": "biome lint --apply .",
     "format": "biome format .",

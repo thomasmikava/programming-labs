@@ -1,0 +1,25 @@
+{
+  "name": "node-{{projectNumber}}-{{projectKebabName}}",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nest start --watch",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@nestjs/common": "*",
+    "@nestjs/core": "*",
+    "@nestjs/platform-express": "*",
+    "reflect-metadata": "*",
+    "rxjs": "*"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "*",
+    "@nestjs/schematics": "*",
+    "@nestjs/testing": "*",
+    "@types/express": "*",
+    "@types/supertest": "*",
+    "supertest": "*"
+  }
+}
